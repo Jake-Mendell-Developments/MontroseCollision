@@ -4,8 +4,8 @@ error_reporting(E_ALL);
 
 /* START - Required Config */
 $configs['from_name']				= 'Montrose Collision Center Jefferson';								// Your name will be used in emails
-$configs['from_address']			= 'marketing@gomontrose.com';							// Your email address used to send emails
-$configs['to_addresses']			= array('snewsome@gomontrose.com', 'hmiller@gomontrose.com', 'jpease@gomontrose.com');			//  array('jpease@gomontrose.com', 'jandrews@gomontrose.com');  The addresse(s) where to send all the requests
+$configs['from_address']			= 'machavezco@gmail.com';							// Your email address used to send emails
+$configs['to_addresses']			= array('marcochavezco@outlook.com');			//  array('jpease@gomontrose.com', 'jandrews@gomontrose.com');  The addresse(s) where to send all the requests
 /* END - Required Config */
 
 /* START - Optional Configs */
