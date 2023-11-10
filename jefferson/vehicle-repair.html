@@ -402,264 +402,91 @@
     </div>
 
     <!-- = = = = =  = = = = = = = = = CONTACT = = = = =  = = = = = = = = =  -->
-    <section id="contact" class="gray-bg section-padd text-light">
+    <section class="gray-bg section-padd text-light">
       <div class="container">
         <div class="row contactmain-row">
-          <p class="text-big text-uppercase ps-0">REQUEST AN APPOINTMENT</p>
+          <p class="text-big text-uppercase ps-0">How can we help you?</p>
           <div class="title-divider"></div>
           <p class="raleway subtitle-contact ps-0 pt-3">
-            Please take a moment to complete the following information so that
-            we may better serve you. Once you have submitted your information,
-            you will be contacted by a customer service specialist.
+            <strong style="font-weight: 600"
+              >SCHEDULE A COLLISION REPAIR TODAY!</strong
+            ><br />
+            At Montrose Collision Center of Jefferson, we are ready to repair
+            frame damage, fix dents, apply a new coat of paint, and much more.
+            The only thing you need to do is schedule a service appointment
+            online when you need a collision repair near Ashtabula, Jefferson,
+            Conneaut, Kingsville, and Geneva.
           </p>
         </div>
         <div class="row contactmain-row">
-          <div id="restaurant-contact-form" class="form-container">
-            <!-- START copy section: Restaurant Contact Form -->
-            <form
-              class="contactMe theme-london mt-3 needs-validation"
-              novalidate
-              action="contactme/send-restaurant-contact-form.php"
-              method="POST"
-              enctype="multipart/form-data"
-            >
-              <p class="text-medium text-light raleway m-0">
-                VEHICLE YOU NEED SERVICED
-              </p>
-              <hr />
-              <div class="form-row four">
-                <div>
-                  <div class="title text-light required">Year:</div>
+          <div class="col-12 col-md-6 px-0">
+            <!-- START Contact Form -->
+            <form class="contactMe theme-london mt-3" id="contactForm">
+              <section>
+                <div class="form-row">
+                  <div class="title text-light">Your name</div>
                   <input
-                    type="number"
-                    name="year"
-                    data-displayname="Year"
+                    type="text"
+                    name="name"
                     class="field"
-                    placeholder="Year"
-                    pattern="\d{4}"
-                    maxlength="4"
-                    autocomplete="off"
-                    required
+                    placeholder="Your name"
+                    required=""
                   />
                 </div>
-                <div>
-                  <div class="title text-light required">Make:</div>
-                  <input
-                    type="text"
-                    name="make"
-                    data-displayname="Make"
-                    class="field"
-                    placeholder="Make"
-                    required
-                  />
-                </div>
-                <div>
-                  <div class="title text-light required">Model:</div>
-                  <input
-                    type="text"
-                    name="model"
-                    data-displayname="Model"
-                    class="field"
-                    placeholder="Model"
-                    required
-                  />
-                </div>
-                <div>
-                  <div class="title text-light">Trim:</div>
-                  <input
-                    type="text"
-                    name="trim"
-                    data-displayname="Trim"
-                    class="field"
-                    placeholder="Trim"
-                  />
-                </div>
-              </div>
-              <div class="form-row four">
-                <div>
-                  <div class="title text-light required">Preferred Date:</div>
-                  <input
-                    type="text"
-                    name="day"
-                    data-displayname="Day"
-                    class="field cm-date"
-                    placeholder="Day"
-                    autocomplete="off"
-                    required
-                  />
-                </div>
-                <div>
-                  <div class="title text-light required">Preferred Time:</div>
-                  <input
-                    type="text"
-                    name="time"
-                    data-displayname="Time"
-                    class="field cm-time"
-                    placeholder="Time"
-                    autocomplete="off"
-                    required
-                  />
-                </div>
-                <div>
-                  <div class="title text-light">Approximate Mileage:</div>
-                  <input
-                    type="text"
-                    name="mileage"
-                    data-displayname="Mileage"
-                    class="field"
-                    placeholder="Mileage"
-                  />
-                </div>
-                <div></div>
-              </div>
-              <div class="form-row">
-                <div class="title text-light">Service Needs:</div>
-                <textarea
-                  name="message"
-                  data-displayname="Message"
-                  class="field"
-                  placeholder="Message"
-                ></textarea>
-              </div>
-
-              <p class="text-medium text-light raleway m-0">
-                PERSONAL INFORMATION
-              </p>
-              <hr />
-
-              <div class="form-row two">
-                <div>
-                  <div class="title text-light required">First Name:</div>
-                  <input
-                    type="text"
-                    name="firstname"
-                    data-displayname="FirstName"
-                    class="field"
-                    placeholder="First Name"
-                    required
-                  />
-                </div>
-                <div>
-                  <div class="title text-light required">Last Name:</div>
-                  <input
-                    type="text"
-                    name="lastname"
-                    data-displayname="LastName"
-                    class="field"
-                    placeholder="Last Name"
-                    required
-                  />
-                </div>
-              </div>
-              <div class="form-row four">
-                <div>
-                  <div class="title text-light required">E-mail:</div>
+                <div class="form-row">
+                  <div class="title text-light">Your e-mail</div>
                   <input
                     type="email"
                     name="email"
-                    data-displayname="E-mail"
                     class="field"
-                    placeholder="E-mail"
-                    required
+                    placeholder="Your e-mail"
+                    required=""
                   />
                 </div>
-                <div>
-                  <div class="title text-light required">Phone number:</div>
+                <div class="form-row">
+                  <div class="title text-light">Your phone</div>
                   <input
                     type="tel"
                     name="phone"
-                    data-displayname="Phone"
                     class="field"
-                    placeholder="Phone number"
+                    placeholder="Your e-mail"
+                    required=""
+                  />
+                </div>
+                <div class="form-row">
+                  <div class="title text-light">Your car</div>
+                  <input
+                    type="text"
+                    name="car"
+                    class="field"
+                    placeholder="Your e-mail"
+                    required=""
+                  />
+                </div>
+                <div class="form-row mb-0">
+                  <div class="title text-light">Message</div>
+                  <textarea
+                    name="message"
+                    class="field"
+                    placeholder="Message"
                     required
-                  />
+                  ></textarea>
                 </div>
-                <div>
-                  <div class="title text-light">Alternate Phone:</div>
-                  <input
-                    type="tel"
-                    name="phonealt"
-                    data-displayname="PhoneAlt"
-                    class="field"
-                    placeholder="Alternate Phone"
-                  />
-                </div>
-                <div></div>
-              </div>
-              <div class="form-row four">
-                <div>
-                  <div class="title text-light">Address:</div>
-                  <input
-                    type="text"
-                    name="address"
-                    data-displayname="Address"
-                    class="field"
-                    placeholder="Address"
-                    autocomplete="street-address"
-                  />
-                </div>
-                <div>
-                  <div class="title text-light">City:</div>
-                  <input
-                    type="text"
-                    name="city"
-                    data-displayname="City"
-                    class="field"
-                    placeholder="City"
-                    autocomplete="address-level2"
-                  />
-                </div>
-                <div>
-                  <div class="title text-light">State:</div>
-                  <input
-                    type="text"
-                    name="state"
-                    data-displayname="State"
-                    class="field"
-                    placeholder="State"
-                    autocomplete="address-level1"
-                  />
-                </div>
-                <div>
-                  <div class="title text-light required">Zip:</div>
-                  <input
-                    type="text"
-                    name="zip"
-                    data-displayname="Zip"
-                    class="field"
-                    placeholder="Zip"
-                    autocomplete="postal-code"
-                  />
-                </div>
-              </div>
 
-              <div class="msg"></div>
+                <div class="msg"></div>
 
-              <button class="btn" type="submit" data-sending="Sending...">
-                Schedule
-              </button>
+                <button
+                  class="btn raleway text-uppercase"
+                  id="submitBtn"
+                  type="submit"
+                >
+                  Send
+                </button>
+              </section>
             </form>
-            <!-- END copy section: Restaurant Contact Form -->
+            <!-- END Contact Form -->
           </div>
-        </div>
-
-        <div class="row contactmain-row mt-5 align-items-center">
-          <div class="col-12 mb-4">
-            <p class="raleway subtitle-contact mb-0">
-              <strong style="font-weight: 600"
-                >SCHEDULE A COLLISION REPAIR TODAY!</strong
-              >
-            </p>
-            <div class="title-divider my-2"></div>
-            <p class="raleway subtitle-contact">
-              At Montrose Collision Center of Jefferson, we are ready to repair
-              frame damage, fix dents, apply a new coat of paint, and much more.
-              The only thing you need to do is schedule a service appointment
-              online when you need a collision repair near Ashtabula, Jefferson,
-              Conneaut, Kingsville, and Geneva.
-            </p>
-          </div>
-          <div class="col-12 col-md-6">
+          <div class="col-12 col-md-6 ps-0 ps-md-5 pt-5 pt-md-4 pe-0">
             <table class="table table-bordered info-hours text-center">
               <thead>
                 <tr>
@@ -680,8 +507,7 @@
                 </td>
               </tr>
             </table>
-          </div>
-          <div class="col-12 col-md-6">
+
             <div class="dealer-info">
               <p class="raleway text-light mb-1">
                 <span class="icon-asset material-icons md-24 pe-1"
@@ -700,12 +526,11 @@
               <p class="raleway text-light mb-1">
                 <span class="icon-asset material-icons md-24 pe-1">place</span>
                 <a href="https://goo.gl/maps/jAdpwvh8X1JohPSK7" target="new">
-                  310 S Chestnut St, Jefferson, OH 44047, USA</a
-                >
+                  310 S Chestnut St, Jefferson, OH 44047, USA
+                </a>
               </p>
             </div>
-          </div>
-          <div class="col-12 mt-4">
+
             <!-- GOOGLE MAP -->
             <div class="map-responsive">
               <iframe
@@ -787,24 +612,13 @@
 
     <script src="js/scroll-anim.js"></script>
 
+    <!-- BABEL -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
     <!-- START js contactform section -->
-    <script src="contactme/js/jquery-3.3.1.min.js"></script>
-    <script src="contactme/js/weakmap-polyfill.min.js"></script>
-    <script src="contactme/js/formdata.min.js"></script>
-    <script src="contactme/js/bootstrap-datepicker.min.js"></script>
-    <script src="contactme/js/bootstrap-datepicker-lang/en.js"></script>
-    <script src="contactme/js/jquery.timepicker.min.js"></script>
-    <script src="contactme/js/select2.full.min.js"></script>
-    <script src="contactme/js/select2-lang/en.js"></script>
-    <!--[if lt IE 9
-      ]><script src="contactme/js/EQCSS-polyfills-1.7.0.min.js"></script
-    ><![endif]-->
-    <script src="contactme/js/EQCSS-1.7.0.min.js"></script>
-    <script src="contactme/js/contactme-config.js"></script>
-    <script src="contactme/js/contactme.js"></script>
-    <!-- To enable Google reCAPTCHA, uncomment the next line: -->
-    <!-- <script src="https://www.google.com/recaptcha/api.js?onload=initRecaptchas&render=explicit" async defer></script> -->
+    <script src="contactme/js/contact-form.js"></script>
     <!-- END contactform section -->
+
 
     <!-- Option 1: Bootstrap Bundle with Popper -->
     <script
