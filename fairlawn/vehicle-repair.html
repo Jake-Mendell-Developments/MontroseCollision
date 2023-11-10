@@ -410,19 +410,13 @@
         <div class="row contactmain-row">
           <div class="col-12 col-md-6 px-0">
             <!-- START Contact Form -->
-            <form
-              class="contactMe theme-london mt-3"
-              action="contactme/send-simple-form.php"
-              method="POST"
-              enctype="multipart/form-data"
-            >
+            <form class="contactMe theme-london mt-3" id="contactForm">
               <section>
                 <div class="form-row">
                   <div class="title text-light">Your name</div>
                   <input
                     type="text"
                     name="name"
-                    data-displayname="Name"
                     class="field"
                     placeholder="Your name"
                     required=""
@@ -433,7 +427,6 @@
                   <input
                     type="email"
                     name="email"
-                    data-displayname="Email"
                     class="field"
                     placeholder="Your e-mail"
                     required=""
@@ -443,19 +436,17 @@
                   <div class="title text-light">Your phone</div>
                   <input
                     type="tel"
-                    name="email"
-                    data-displayname="Email"
+                    name="phone"
                     class="field"
                     placeholder="Your e-mail"
                     required=""
                   />
                 </div>
                 <div class="form-row">
-                  <div class="title text-light">Your car (optional)</div>
+                  <div class="title text-light">Your car</div>
                   <input
                     type="text"
-                    name="email"
-                    data-displayname="Email"
+                    name="car"
                     class="field"
                     placeholder="Your e-mail"
                     required=""
@@ -465,27 +456,18 @@
                   <div class="title text-light">Message</div>
                   <textarea
                     name="message"
-                    data-displayname="Message"
                     class="field"
                     placeholder="Message"
                     required
                   ></textarea>
                 </div>
-                <!-- Google reCAPTCHA -->
-                <!-- Create a site key for your website: https://www.google.com/recaptcha -->
-                <!-- Replace YOUR_SITE_KEY_HERE with your site key -->
-                <!-- To enable Google reCAPTCHA V2, uncomment the next line -->
-                <!-- <div class="re-captcha" data-sitekey="YOUR_SITE_KEY_HERE"></div> -->
-                <!-- To enable Google Invisible reCAPTCHA, uncomment the next line -->
-                <!-- <div class="re-captcha invisible" data-sitekey="YOUR_SITE_KEY_HERE"></div> -->
 
                 <div class="msg"></div>
 
                 <button
                   class="btn raleway text-uppercase"
+                  id="submitBtn"
                   type="submit"
-                  data-sending="Sending..."
-                  data-text="Send"
                 >
                   Send
                 </button>
@@ -638,23 +620,11 @@
 
     <script src="js/scroll-anim.js"></script>
 
+    <!-- BABEL -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
     <!-- START js contactform section -->
-    <script src="contactme/js/jquery-3.3.1.min.js"></script>
-    <script src="contactme/js/weakmap-polyfill.min.js"></script>
-    <script src="contactme/js/formdata.min.js"></script>
-    <script src="contactme/js/bootstrap-datepicker.min.js"></script>
-    <script src="contactme/js/bootstrap-datepicker-lang/en.js"></script>
-    <script src="contactme/js/jquery.timepicker.min.js"></script>
-    <script src="contactme/js/select2.full.min.js"></script>
-    <script src="contactme/js/select2-lang/en.js"></script>
-    <!--[if lt IE 9
-      ]><script src="contactme/js/EQCSS-polyfills-1.7.0.min.js"></script
-    ><![endif]-->
-    <script src="contactme/js/EQCSS-1.7.0.min.js"></script>
-    <script src="contactme/js/contactme-config.js"></script>
-    <script src="contactme/js/contactme.js"></script>
-    <!-- To enable Google reCAPTCHA, uncomment the next line: -->
-    <!-- <script src="https://www.google.com/recaptcha/api.js?onload=initRecaptchas&render=explicit" async defer></script> -->
+    <script src="contactme/js/contact-form.js"></script>
     <!-- END contactform section -->
 
     <!-- Option 1: Bootstrap Bundle with Popper -->
