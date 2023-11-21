@@ -4,8 +4,8 @@ const emails = ['marcochavezco@outlook.com'];
 
 const sendEmail = async (emails, values) => {
   const { name, email, phone, car, message } = values;
-  const location = 'Montrose Collision Center of Hermitage';
-  const _subject = 'New Collision Center of Hermitage submission!';
+  const location = 'Montrose Collision Center of Sharon';
+  const _subject = 'New Collision Center of Sharon submission!';
 
   await Promise.all(
     emails.map((e) => {
