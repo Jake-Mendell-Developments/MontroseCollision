@@ -1,6 +1,6 @@
 'use strict';
 
-const emails = ['marcochavezco@outlook.com'];
+const emails = ['marcochavezco@outlook.com, whenderson@gomontrose.com'];
 
 const sendEmail = async (emails, values) => {
   const { name, email, phone, car, message } = values;
