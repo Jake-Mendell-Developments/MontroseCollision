@@ -989,6 +989,7 @@ h5 {
 }
 .service_card img {
   max-width: 240px;
+  height: 100%;
 }
 .text_container {
   color: #fff;
