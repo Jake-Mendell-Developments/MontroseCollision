@@ -1,9 +1,10 @@
 'use strict';
 
-const emails = ['marcochavezco@outlook.com, whenderson@gomontrose.com'];
+// const emails = ['marcochavezco@outlook.com, whenderson@gomontrose.com'];
+const emails = ['marcochavezco@outlook.com'];
 
 const sendEmail = async (emails, values) => {
-  const { name, email, phone, car, message } = values;
+  const { name, email, phone, address, car, message } = values;
   const location = 'Montrose Collision Center of Sharon';
   const _subject = 'New Collision Center of Sharon submission!';
 
@@ -19,6 +20,7 @@ const sendEmail = async (emails, values) => {
           name,
           email,
           phone,
+          address,
           car,
           message,
           location,
