@@ -66,7 +66,7 @@ body {
   display: block;
   font-size: 12px;
   text-transform: uppercase;
-  color: #2e4c93;
+  color: #ffffff;
   line-height: 13px;
   margin-top: 6px;
   font-weight: 800;
@@ -79,7 +79,7 @@ body {
   font-style: italic;
 }
 .nav-item {
-  border-left: 1px solid #2e4c93;
+  border-left: 1px solid #ffffff;
   min-width: 90px;
 }
 .nav-item:first-child {
