@@ -79,7 +79,6 @@ body {
   font-style: italic;
 }
 .nav-item {
-  border-left: 1px solid #ffffff;
   min-width: 90px;
 }
 .nav-item:first-child {
