@@ -604,10 +604,10 @@ max-width: 500px;
 }
 
 /* JM - added in these styles to differentiate this section between homepage and Ford Cert Collision page */
-.repairRowFord{
+.repairRowCert, .repairRowFord{
     width: 50%;
     height: 100%;
-    background-image: url(../img/ford-certified-collision-repair-mustang.jpg);
+    /* background-image: url(../img/ford-certified-collision-repair-mustang.jpg); */
     background-size: cover;
     background-position: center 75%;
     position: absolute;
@@ -1302,7 +1302,7 @@ iframe {
     left: 0;
     bottom: -180px;
     }
-    /* To fix the image for this section on mobile */
+    /* To fix the image for this section on mobile - JM */
     .review-section-cert-page{
         top:100%;
         transform:translateY(0);
