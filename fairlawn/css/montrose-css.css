@@ -644,6 +644,8 @@ max-width: 500px;
     position: absolute;
     left: 50%;
     right: 0;
+    top: 50%;
+    transform: translateY(-50%);
 }
 
 h5 {
@@ -1301,8 +1303,8 @@ iframe {
     bottom: -180px;
     }
     .review-section-cert-page{
-        top:50%;
-        transform:translateY(-50%);
+        top:0;
+        transform:translateY(0);
     }
     #reviews.section-padd {
     padding: 3.5rem 0 14rem 0;
