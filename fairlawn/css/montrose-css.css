@@ -1302,8 +1302,9 @@ iframe {
     left: 0;
     bottom: -180px;
     }
+    /* To fix the image for this section on mobile */
     .review-section-cert-page{
-        top:0;
+        top:100%;
         transform:translateY(0);
     }
     #reviews.section-padd {
