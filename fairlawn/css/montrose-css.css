@@ -636,6 +636,15 @@ max-width: 500px;
     left: 50%;
     right: 0;
 }
+.review-section-cert-page{
+    width: 70%;
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    left: 50%;
+    right: 0;
+}
 
 h5 {
 	font-family: 'Raleway', sans-serif;
@@ -1290,6 +1299,10 @@ iframe {
     position: absolute;
     left: 0;
     bottom: -180px;
+    }
+    .review-section-cert-page{
+        top:50%;
+        transform:translateY(-50%);
     }
     #reviews.section-padd {
     padding: 3.5rem 0 14rem 0;
