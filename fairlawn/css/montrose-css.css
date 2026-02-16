@@ -46,7 +46,11 @@ font-family: 'Raleway', sans-serif;
 	text-decoration: none;
 	font-weight: 600;
 	font-size: 12px;
+<<<<<<< HEAD
 
+=======
+	
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 }
 .menu-two li.active {
 	background-color: #f8f9fa;
@@ -57,7 +61,11 @@ font-family: 'Raleway', sans-serif;
 }
 .nav-container {
 	background-color: #e6e6e6;
+<<<<<<< HEAD
 	-webkit-box-shadow: 0px 4px 12px 0px rgba(0,0,0,0.6);
+=======
+	-webkit-box-shadow: 0px 4px 12px 0px rgba(0,0,0,0.6); 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 box-shadow: 0px 2px 10px 0px rgba(0,0,0,0.4);
 }
 .logoNav {
@@ -82,7 +90,11 @@ box-shadow: 0px 2px 10px 0px rgba(0,0,0,0.4);
 .nav-item {
 	border-left: 1px solid #2e4c93;
 	min-width: 90px;
+<<<<<<< HEAD
 
+=======
+	
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 }
 .nav-item:first-child {
 	border-left:none
@@ -196,6 +208,7 @@ box-shadow: 0px 2px 10px 0px rgba(0,0,0,0.4);
 	padding: 6.5rem 0;
 }
 .lightgray-bg {
+<<<<<<< HEAD
 	background-color: #f2f2f2;
 }
 .gray-bg {
@@ -203,6 +216,15 @@ box-shadow: 0px 2px 10px 0px rgba(0,0,0,0.4);
 }
 .blue-bg {
 	background-color: #2e4c93;
+=======
+	background-color: #f2f2f2; 
+}
+.gray-bg {
+	background-color: #414143; 
+}
+.blue-bg {
+	background-color: #2e4c93; 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 }
 .darkgray-bg {
 	background-color: #1a191d;
@@ -214,7 +236,11 @@ box-shadow: 0px 2px 10px 0px rgba(0,0,0,0.4);
 	border-top: solid 1px #67696c;
 	border-bottom:  solid 1px #67696c;
 }
+<<<<<<< HEAD
 .two-buttons {
+=======
+.two-buttons { 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 	text-align: center
 }
 .two-buttons span {
@@ -547,7 +573,11 @@ box-shadow: 0px 2px 10px 0px rgba(0,0,0,0.4);
 }
 
 #hero2 .accordion-flush {
+<<<<<<< HEAD
 max-width: 500px;
+=======
+max-width: 500px;	
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 	margin-top: 30px
 }
 .accordion-flush .accordion-item .accordion-button.collapsed {
@@ -568,7 +598,11 @@ max-width: 500px;
     font-size: 14px;
     font-weight: 700;
     padding: 10px 20px;
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 }
 .accordion-button:focus {
     z-index: 3;
@@ -602,6 +636,7 @@ max-width: 500px;
 	top: 0;
     right: 0;
 }
+<<<<<<< HEAD
 
 /* JM - added in these styles to differentiate this section between homepage and Certified Collision pages */
 .repairRowCert{
@@ -614,6 +649,8 @@ max-width: 500px;
     right: 0;
 }
 
+=======
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 .review-section {
 	width: 70%;
 	height: 100%;
@@ -624,6 +661,7 @@ max-width: 500px;
 	left: 50%;
 	right: 0;
 }
+<<<<<<< HEAD
 /* JM - added in these styles to differentiate this section between homepage and Ford Cert Collision page */
 .review-section-ford{
     width: 70%;
@@ -647,6 +685,8 @@ max-width: 500px;
     transform: translateY(-50%);
 }
 
+=======
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 h5 {
 	font-family: 'Raleway', sans-serif;
 	font-size: 18px;
@@ -693,7 +733,11 @@ h5 {
 
 .btn-bluebg {
 	background-color: #2e4c93;
+<<<<<<< HEAD
 	border: solid 1px #ffffff;
+=======
+	border: solid 1px #ffffff; 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 	margin-left: 0px;
 	transition: .3s;
 }
@@ -892,7 +936,11 @@ h5 {
 	content: "\2022";
   color: #2e4c93;
   font-weight: bold;
+<<<<<<< HEAD
   display: inline-block;
+=======
+  display: inline-block; 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
   width: 1.3em;
   margin-left: -1.3em;
 	font-size: 2rem;
@@ -916,7 +964,11 @@ h5 {
 	content: "\2022";
   color: #2e4c93;
   font-weight: bold;
+<<<<<<< HEAD
   display: inline-block;
+=======
+  display: inline-block; 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
   width: 1.3em;
   margin-left: -1.3em;
 	font-size: 2rem;
@@ -980,7 +1032,11 @@ h5 {
 
 .service_btn {
 	background-color: transparent;
+<<<<<<< HEAD
 	border: solid 1px #ffffff;
+=======
+	border: solid 1px #ffffff; 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 	margin-left: 0px;
 	transition: .3s;
 }
@@ -1067,7 +1123,11 @@ img.grayscale {
 	left: 0;
 	text-align: center;
 	background-color: #2e4c93;
+<<<<<<< HEAD
 	-webkit-box-shadow: 0px 2px 8px 1px rgba(0,0,0,0.6);
+=======
+	-webkit-box-shadow: 0px 2px 8px 1px rgba(0,0,0,0.6); 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 	box-shadow: 0px 2px 8px 1px rgba(0,0,0,0.6);
 }
 
@@ -1188,6 +1248,7 @@ iframe {
 }
 
 /* XX-Large devices (larger desktops, 1400px and down)*/
+<<<<<<< HEAD
 @media (min-width: 1400px) {
 }
 /* X-Large devices (larger desktops, 1200px and up)*/
@@ -1196,13 +1257,27 @@ iframe {
 
 /* X-Large devices (large desktops, 1200px and down)*/
 @media (max-width: 1200px) {
+=======
+@media (min-width: 1400px) { 
+}
+/* X-Large devices (larger desktops, 1200px and up)*/
+@media (min-width: 1200px) { 
+}
+
+/* X-Large devices (large desktops, 1200px and down)*/
+@media (max-width: 1200px) { 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
     .about-section-one {
     background-position: left 31% center;
 }
 }
 
 /* Large devices (desktops, 992px and down)*/
+<<<<<<< HEAD
 @media (max-width: 992px) {
+=======
+@media (max-width: 992px) { 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
    .text_container {
     padding: 10px 20px;
     width: 100%;
@@ -1247,7 +1322,11 @@ iframe {
 }
 
 /* Medium devices (tablets, 768px and down)*/
+<<<<<<< HEAD
 @media (max-width: 767px) {
+=======
+@media (max-width: 767px) { 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
     .NO-tablet-down {
         display: none;
     }
@@ -1280,7 +1359,11 @@ iframe {
     .numberCall {
     font-size: 1rem !important;
     }
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
     #hero1 .col-md-6 {
         padding: 20px 20px;
         text-align: center;
@@ -1301,11 +1384,14 @@ iframe {
     left: 0;
     bottom: -180px;
     }
+<<<<<<< HEAD
     /* To fix the image for this section on mobile - JM */
     .review-section-cert-page{
         top:100%;
         transform:translateY(0);
     }
+=======
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
     #reviews.section-padd {
     padding: 3.5rem 0 14rem 0;
 }
@@ -1338,7 +1424,11 @@ iframe {
 }
 
 /* Small devices (landscape phones, 576px and down)*/
+<<<<<<< HEAD
 @media (max-width: 576px) {
+=======
+@media (max-width: 576px) { 
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
     .NO-mobile {
         display: none !important;
     }
@@ -1407,7 +1497,11 @@ iframe {
     width: auto;
 }
     .logo-header-mobile {
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
         text-align: center;
     }
     .logo-header-mobile img {
@@ -1497,5 +1591,9 @@ iframe {
     .info-hours td {
     padding: 6px 10px;
     }
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> 18d9f408e79eb48e4bd25951f4d60491188e005a
 }
